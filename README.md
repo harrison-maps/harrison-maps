@@ -4,7 +4,7 @@ Second-year Computer Science student at Makerere University (Kampala, Uganda), b
 
 I like turning real local problems fire risk, maternal health, market access, livestock health into working products, and I regularly build for hackathons, grants, and challenges.
 
----
+
 
 ## Languages & Tools
 
@@ -36,7 +36,7 @@ I like turning real local problems fire risk, maternal health, market access, li
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
----
+
 
 ##  Featured Projects
 
@@ -54,14 +54,14 @@ I like turning real local problems fire risk, maternal health, market access, li
 | **[production-workforce-insights-analysis](https://github.com/harrison-maps/production-workforce-insights-analysis)** | Analysis of a production dataset to understand delays, workforce efficiency, and output across roles and suppliers | Jupyter Notebook, Python |
 | **[Hardware-management-app](https://github.com/harrison-maps/Hardware-management-app)** / **[hardwareapp](https://github.com/harrison-maps/hardwareapp)** | Sales tracking and bookkeeping tools for small-scale hardware businesses | Python |
 
----
+
 
 ##  GitHub Stats
 
 ![Ssempala's GitHub stats](https://github-readme-stats.vercel.app/api?username=harrison-maps&show_icons=true&theme=default)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harrison-maps&layout=compact)
 
----
+
 
 ##  Currently
 
@@ -70,7 +70,7 @@ I like turning real local problems fire risk, maternal health, market access, li
 - Growing **BoldHer Foundation Uganda**
 - Looking for hackathons, grants, and collaborations that let me ship real products
 
----
+
 
 ##  Reach me
 
